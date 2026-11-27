@@ -56,7 +56,8 @@ class Hold {
 Item <|-- Book
 Item <|-- DVD
 Item <|-- ReferenceItem
-
 Member "1" --> "*" Hold : places
 Hold "*" --> "1" Item : on
+Librarian --> Item : adds
+Librarian --> Member : waives fee
 @enduml
